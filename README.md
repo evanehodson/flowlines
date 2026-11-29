@@ -1,0 +1,49 @@
+# flowlines
+
+Elevation-only pen-plotter landscape. Streams global DEM tiles, traces downhill flow + ridge spines, fragments into dashes, feathers ink radially from the summit. No hillshade, no baked lighting.
+
+Pen: 0.5px `#1a1a1a` on paper. 1600x900.
+
+![Mount Marcy, NY](preview.png)
+
+## run
+
+```
+python -u flowlines.py --place marcy
+```
+
+## places
+
+`PLACES` in the script: `lat, lon, size_km=(E-W, N-S), yaw`
+
+yaw: `0` = look N, `90` = W, `180` = S, `270` = E
+
+## flags
+
+| flag | does |
+|---|---|
+| `--place NAME` | pick `PLACES` entry |
+| `--cam-check` | hidden-surface point cloud → `cam_check.png`, no SVG |
+| `--dem-check` | hillshade → `dem_check.png` |
+
+## knobs
+
+```python
+CAMERA_PITCH_DEG       # view angle
+baseline_height_cap    # relief, x crop width
+VIGNETTE_CORE_KM       # solid-ink radius
+VIGNETTE_OUTER_A/B_KM  # feather limit, E-W / N-S
+THINNING_MODE          # radial | elevation | slope
+PASS_SPACINGS          # hatch density
+FRAGMENT_FREQUENCY     # dash length
+```
+
+## deps
+
+numpy scipy pillow numba · rasterio (local GeoTIFF only)
+
+## out
+
+`output_<place>.svg`
+
+Tiles cached at `%LOCALAPPDATA%\flowlines_tiles`.
