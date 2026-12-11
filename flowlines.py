@@ -75,13 +75,13 @@ UNIFIED_COLOR = "#1a1a1a"
 BG_COLOR = "#fbfbf9"      
 
 # Flowline Tracing Parameters
-SHADOW_MIN_SPACING = 15.0  # min stroke gap in shadows (DEM px; ~1.4 mm on paper)
-HIGHLIGHT_MAX_SPACING = 30.0  # max stroke gap in highlights (~2.7 mm), hand-drawable
+SHADOW_MIN_SPACING = 6.5   # min stroke gap in shadows (DEM px; ~0.6 mm on paper)
+HIGHLIGHT_MAX_SPACING = 13.0  # max stroke gap in highlights (~1.2 mm)
 
-PASS_SPACINGS = [20, 14, 10] 
+PASS_SPACINGS = [10, 7, 5] 
 STEP_SIZE = 0.5          
 MAX_STEPS = 3000          
-MIN_LINE_LENGTH = 30      
+MIN_LINE_LENGTH = 24      
 SLOPE_THRESHOLD = 0.001   
 
 # Ridgeline Settings
@@ -90,8 +90,8 @@ MAX_GAP_PIXELS = 15.0
 DEPTH_TOLERANCE = 8.0  
 RIDGE_ACCUM_FACTOR = 0.6     # spine threshold as a fraction of crop width
 RIDGE_MIN_LEN = 30           # minimum spine length in pixels
-RIDGE_SEED_BAND = 10         # width of the extra seed band each side of a spine
-RIDGE_SEED_STEP = 6          # spacing of extra seeds inside that band
+RIDGE_SEED_BAND = 11         # width of the extra seed band each side of a spine
+RIDGE_SEED_STEP = 4          # spacing of extra seeds inside that band
 
 # Thinning: Hood-style radial vignette centred on the summit. Full ink around
 # the peak, fading outward to scattered dashes at the foot of the massif.
@@ -125,8 +125,8 @@ VIGNETTE_OUTER_A_KM = 2.90     # fade limit, east-west
 VIGNETTE_OUTER_B_KM = 10.0     # fade limit, north-south (foreground/background)
 
 # Wave Fragmentation
-FRAGMENT_FREQUENCY = 0.10   
-MIN_FRAGMENT_VERTS = 5      
+FRAGMENT_FREQUENCY = 0.14   
+MIN_FRAGMENT_VERTS = 4      
 
 
 # ==========================================
