@@ -1,6 +1,6 @@
 # flowlines
 
-Elevation-only pen-plotter landscape. Streams global DEM tiles, traces downhill flow + ridge spines, fragments into dashes, feathers ink radially from the summit. No hillshade, no baked lighting.
+Elevation-only pen landscape, spaced for hand drawing. Streams global DEM tiles, traces downhill flow + ridge spines, fragments into dashes, feathers ink radially from the summit. No hillshade, no baked lighting.
 
 Pen: 0.5px `#1a1a1a` on paper. Page 1600x2071 = 8.5x11 letter; art in the bottom half (8.5x5.5 landscape).
 
@@ -38,7 +38,9 @@ baseline_height_cap    # relief, x crop width
 VIGNETTE_CORE_KM       # solid-ink radius
 VIGNETTE_OUTER_A/B_KM  # feather limit, E-W / N-S
 THINNING_MODE          # radial | elevation | slope
-PASS_SPACINGS          # hatch density
+SHADOW_MIN_SPACING     # tightest stroke gap (hand-draw density)
+HIGHLIGHT_MAX_SPACING  # widest stroke gap
+PASS_SPACINGS          # seed grid
 FRAGMENT_FREQUENCY     # dash length
 ```
 
