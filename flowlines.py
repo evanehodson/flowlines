@@ -19,7 +19,7 @@ import matplotlib.pyplot as plt
 # ==========================================
 # 1. PARAMETERS (TUNING WORKSPACE)
 # ==========================================
-CANVAS_W, CANVAS_H = 1600, 900
+CANVAS_W, CANVAS_H = 1600, 2071
 
 # ---- Area of Interest (global: centre + ground extent in kilometres) ----
 PLACES = {
@@ -367,7 +367,7 @@ rows, cols = dem.shape
 scale_factor = CANVAS_W / cols
 horizontal_span = cols * scale_factor
 baseline_height_cap = horizontal_span * 0.34
-SCREEN_Y_OFFSET = CANVAS_H * 0.72
+SCREEN_Y_OFFSET = CANVAS_H * 0.85
 
 
 def project_points(rot_x, rot_y, z):

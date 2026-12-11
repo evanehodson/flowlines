@@ -2,7 +2,7 @@
 
 Elevation-only pen-plotter landscape. Streams global DEM tiles, traces downhill flow + ridge spines, fragments into dashes, feathers ink radially from the summit. No hillshade, no baked lighting.
 
-Pen: 0.5px `#1a1a1a` on paper. 1600x900.
+Pen: 0.5px `#1a1a1a` on paper. Page 1600x2071 = 8.5x11 letter; art in the bottom half (8.5x5.5 landscape).
 
 ![Mount Marcy, NY](preview.png)
 
@@ -11,6 +11,10 @@ Pen: 0.5px `#1a1a1a` on paper. 1600x900.
 ```
 python -u flowlines.py --place marcy
 ```
+
+## view
+
+`index.html` — fullscreen letter page, height-fit on 1920x1080. Print → 8.5x11, no margin.
 
 ## places
 

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mount Marcy — flowlines</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #d9d7d1;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .page {
+    width: min(100vw, calc(100dvh * 8.5 / 11));
+    height: min(100dvh, calc(100vw * 11 / 8.5));
+    background: #fbfbf9;
+    box-shadow: 0 0 0 1px #c9c7c1, 0 12px 40px rgba(0, 0, 0, 0.18);
+  }
+  .page img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  @media print {
+    @page { size: letter; margin: 0; }
+    html, body { background: #fff; }
+    body { display: block; }
+    .page {
+      width: 8.5in;
+      height: 11in;
+      box-shadow: none;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <img src="output_marcy.svg" alt="Mount Marcy, drawn in flowlines">
+  </div>
+</body>
+</html>
