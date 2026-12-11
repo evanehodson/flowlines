@@ -75,13 +75,13 @@ UNIFIED_COLOR = "#1a1a1a"
 BG_COLOR = "#fbfbf9"      
 
 # Flowline Tracing Parameters
-SHADOW_MIN_SPACING = 6.5   # min stroke gap in shadows (DEM px; ~0.6 mm on paper)
-HIGHLIGHT_MAX_SPACING = 13.0  # max stroke gap in highlights (~1.2 mm)
+SHADOW_MIN_SPACING = 5.5   # min stroke gap in shadows (DEM px; ~0.5 mm on paper)
+HIGHLIGHT_MAX_SPACING = 11.0  # max stroke gap in highlights (~1.0 mm)
 
-PASS_SPACINGS = [10, 7, 5] 
+PASS_SPACINGS = [9, 6, 4] 
 STEP_SIZE = 0.5          
 MAX_STEPS = 3000          
-MIN_LINE_LENGTH = 24      
+MIN_LINE_LENGTH = 22      
 SLOPE_THRESHOLD = 0.001   
 
 # Ridgeline Settings
