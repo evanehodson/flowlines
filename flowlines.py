@@ -123,9 +123,10 @@ NEAR_MARGIN_PX = 26
 VIGNETTE_CORE_KM = 1.05        # solid-ink radius around the summit
 VIGNETTE_OUTER_A_KM = 2.90     # fade limit, east-west
 VIGNETTE_OUTER_B_KM = 10.0     # fade limit, north-south (foreground/background)
+VIGNETTE_FEATHER_GAMMA = 2.5   # >1 holds full ink longer, then drops fast (less gradual)
 
 # Wave Fragmentation
-FRAGMENT_FREQUENCY = 0.14   
+FRAGMENT_FREQUENCY = 0.075  
 MIN_FRAGMENT_VERTS = 4      
 
 
@@ -200,6 +201,7 @@ def batch_fragment_paths(
                     t = 0.0
                 elif t > 1.0:
                     t = 1.0
+                t = t ** VIGNETTE_FEATHER_GAMMA
                 local_freq = frequency
                 threshold = 1.0 - 2.0 * (1.0 - t * t * (3.0 - 2.0 * t))
 

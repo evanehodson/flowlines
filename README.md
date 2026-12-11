@@ -37,6 +37,7 @@ CAMERA_PITCH_DEG       # view angle
 baseline_height_cap    # relief, x crop width
 VIGNETTE_CORE_KM       # solid-ink radius
 VIGNETTE_OUTER_A/B_KM  # feather limit, E-W / N-S
+VIGNETTE_FEATHER_GAMMA # >1 = holds ink longer, sharper fade
 THINNING_MODE          # radial | elevation | slope
 SHADOW_MIN_SPACING     # tightest stroke gap (hand-draw density)
 HIGHLIGHT_MAX_SPACING  # widest stroke gap
